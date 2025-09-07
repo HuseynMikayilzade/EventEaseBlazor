@@ -1,0 +1,68 @@
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\bin\Debug\net7.0\appsettings.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\bin\Debug\net7.0\EventEaseApp.staticwebassets.runtime.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\bin\Debug\net7.0\EventEaseApp.staticwebassets.endpoints.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\bin\Debug\net7.0\EventEaseApp.exe
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\bin\Debug\net7.0\EventEaseApp.deps.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\bin\Debug\net7.0\EventEaseApp.runtimeconfig.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\bin\Debug\net7.0\EventEaseApp.dll
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\bin\Debug\net7.0\EventEaseApp.pdb
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.AssemblyInfo.cs
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.RazorAssemblyInfo.cache
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.RazorAssemblyInfo.cs
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\scopedcss\Shared\MainLayout.razor.rz.scp.css
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\scopedcss\Shared\NavMenu.razor.rz.scp.css
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\scopedcss\bundle\EventEaseApp.styles.css
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\scopedcss\projectbundle\EventEaseApp.bundle.scp.css
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.dll
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\refint\EventEaseApp.dll
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.pdb
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\EventEaseApp.genruntimeconfig.cache
+C:\Users\User\Desktop\Coursera C#\practice\EventEaseApp\obj\Debug\net7.0\ref\EventEaseApp.dll
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\bin\Debug\net7.0\appsettings.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\bin\Debug\net7.0\EventEaseApp.staticwebassets.endpoints.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\bin\Debug\net7.0\EventEaseApp.staticwebassets.runtime.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\bin\Debug\net7.0\EventEaseApp.exe
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\bin\Debug\net7.0\EventEaseApp.deps.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\bin\Debug\net7.0\EventEaseApp.runtimeconfig.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\bin\Debug\net7.0\EventEaseApp.dll
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\bin\Debug\net7.0\EventEaseApp.pdb
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.AssemblyInfo.cs
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.RazorAssemblyInfo.cache
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.RazorAssemblyInfo.cs
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\scopedcss\Shared\MainLayout.razor.rz.scp.css
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\scopedcss\Shared\NavMenu.razor.rz.scp.css
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\scopedcss\bundle\EventEaseApp.styles.css
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\scopedcss\projectbundle\EventEaseApp.bundle.scp.css
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.dll
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\refint\EventEaseApp.dll
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.pdb
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\EventEaseApp.genruntimeconfig.cache
+C:\Users\User\Desktop\EventEaseBlazor\EventEaseApp\obj\Debug\net7.0\ref\EventEaseApp.dll

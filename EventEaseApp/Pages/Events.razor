@@ -1,0 +1,47 @@
+﻿@page "/events"
+@using EventEaseApp.Components
+@inject EventEaseApp.Services.UserSessionService SessionService
+
+
+<h3>Available Events</h3>
+
+<div class="row">
+    @foreach (var ev in events)
+    {
+        <div class="col-md-4 mb-3">
+            <EventCard Title="@ev.Title"
+                       Description="@ev.Description"
+                       Date="@ev.Date"
+                       OnRegister="() => RegisterForEvent(ev.Title)" />
+        </div>
+    }
+</div>
+
+<h4 class="mt-4">My Registrations</h4>
+<ul>
+    @foreach (var title in SessionService.RegisteredEvents)
+    {
+        <li>@title</li>
+    }
+</ul>
+
+@code {
+    private List<EventModel> events = new()
+    {
+        new EventModel { Title = "Tech Conference 2025", Description = "Learn about AI, ML, and Cloud.", Date = DateTime.Now.AddDays(5) },
+        new EventModel { Title = "Blazor Workshop", Description = "Hands-on Blazor training session.", Date = DateTime.Now.AddDays(10) },
+        new EventModel { Title = "Career Fair", Description = "Meet recruiters and find job opportunities.", Date = DateTime.Now.AddDays(15) }
+    };
+
+    private void RegisterForEvent(string title)
+    {
+        SessionService.RegisterEvent(title);
+    }
+
+    public class EventModel
+    {
+        public string Title { get; set; }
+        public string Description { get; set; }
+        public DateTime Date { get; set; }
+    }
+}

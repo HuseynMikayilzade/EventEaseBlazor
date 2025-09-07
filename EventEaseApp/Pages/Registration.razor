@@ -1,0 +1,60 @@
+﻿@page "/registration"
+@using System.ComponentModel.DataAnnotations
+@using EventEaseApp.Services
+@inject UserSessionService SessionService
+
+<h3 class="mb-4">Event Registration</h3>
+
+<EditForm Model="user" OnValidSubmit="HandleValidSubmit" class="border rounded p-4 shadow-sm bg-light">
+    <DataAnnotationsValidator />
+    <ValidationSummary class="text-danger" />
+
+    <div class="mb-3">
+        <label class="form-label fw-bold">Full Name</label>
+        <input @bind="user.Name" placeholder="Enter your name" class="form-control" />
+        <ValidationMessage For="@(() => user.Name)" class="text-danger" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label fw-bold">Email Address</label>
+        <input @bind="user.Email" placeholder="Enter your email" type="email" class="form-control" />
+        <ValidationMessage For="@(() => user.Email)" class="text-danger" />
+    </div>
+
+    <div class="text-center">
+        <button type="submit" class="btn btn-primary px-4">Register</button>
+    </div>
+</EditForm>
+
+@if (SessionService.RegisteredUsers.Any())
+{
+    <div class="mt-4">
+        <h5>Registered Participants:</h5>
+        <ul class="list-group">
+            @foreach (var participant in SessionService.RegisteredUsers)
+            {
+                <li class="list-group-item">@participant.Name - @participant.Email</li>
+            }
+        </ul>
+    </div>
+}
+
+@code {
+    private UserModel user = new();
+
+    private void HandleValidSubmit()
+    {
+        SessionService.RegisterUser(user);
+        user = new UserModel(); // Reset form after submit
+    }
+
+    public class UserModel
+    {
+        [Required(ErrorMessage = "Name is required.")]
+        public string Name { get; set; }
+
+        [Required(ErrorMessage = "Email is required.")]
+        [EmailAddress(ErrorMessage = "Please enter a valid email address.")]
+        public string Email { get; set; }
+    }
+}

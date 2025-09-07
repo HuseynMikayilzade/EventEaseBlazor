@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|c:\\users\\user\\desktop\\eventeaseblazor\\eventeaseapp\\pages\\registration.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|solutionrelative:pages\\registration.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|c:\\users\\user\\desktop\\eventeaseblazor\\eventeaseapp\\components\\eventcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|solutionrelative:components\\eventcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|c:\\users\\user\\desktop\\eventeaseblazor\\eventeaseapp\\services\\usersessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|solutionrelative:services\\usersessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|c:\\users\\user\\desktop\\eventeaseblazor\\eventeaseapp\\pages\\events.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|solutionrelative:pages\\events.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|c:\\users\\user\\desktop\\eventeaseblazor\\eventeaseapp\\pages\\attendance.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|solutionrelative:pages\\attendance.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|c:\\users\\user\\desktop\\eventeaseblazor\\eventeaseapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|c:\\users\\user\\desktop\\eventeaseblazor\\eventeaseapp\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|solutionrelative:shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|c:\\users\\user\\desktop\\eventeaseblazor\\eventeaseapp\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29F21146-1573-4FE3-85E3-68786B1804C1}|EventEaseApp.csproj|solutionrelative:pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Events.razor",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Pages\\Events.razor",
+              "RelativeDocumentMoniker": "Pages\\Events.razor",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Pages\\Events.razor",
+              "RelativeToolTip": "Pages\\Events.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T21:57:39.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Shared\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Shared\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Shared\\NavMenu.razor",
+              "RelativeToolTip": "Shared\\NavMenu.razor",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T21:55:08.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T21:51:54.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Registration.razor",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Pages\\Registration.razor",
+              "RelativeDocumentMoniker": "Pages\\Registration.razor",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Pages\\Registration.razor",
+              "RelativeToolTip": "Pages\\Registration.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T21:50:36.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Attendance.razor",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Pages\\Attendance.razor",
+              "RelativeDocumentMoniker": "Pages\\Attendance.razor",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Pages\\Attendance.razor",
+              "RelativeToolTip": "Pages\\Attendance.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T21:50:25.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Host.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Pages\\_Host.cshtml",
+              "RelativeDocumentMoniker": "Pages\\_Host.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Pages\\_Host.cshtml",
+              "RelativeToolTip": "Pages\\_Host.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T21:50:11.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EventCard.razor",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Components\\EventCard.razor",
+              "RelativeDocumentMoniker": "Components\\EventCard.razor",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Components\\EventCard.razor",
+              "RelativeToolTip": "Components\\EventCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T21:49:27.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserSessionService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Services\\UserSessionService.cs",
+              "RelativeDocumentMoniker": "Services\\UserSessionService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EventEaseBlazor\\EventEaseApp\\Services\\UserSessionService.cs",
+              "RelativeToolTip": "Services\\UserSessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T21:47:09.009Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

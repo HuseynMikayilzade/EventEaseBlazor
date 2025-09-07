@@ -1,0 +1,12 @@
+﻿@page "/attendance"
+@using EventEaseApp.Services
+@inject UserSessionService SessionService
+
+<h3>Registered Users</h3>
+
+<ul>
+    @foreach (var user in SessionService.RegisteredUsers)
+    {
+        <li>@user.Name - @user.Email</li>
+    }
+</ul>
